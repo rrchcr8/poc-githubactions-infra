@@ -1,0 +1,14 @@
+project_name    = "pocghactions"
+environment     = "dev"
+location        = "westus2"
+
+# F1 = gratis. Si falla por cuota 0, probá otra region (eastus a veces bloquea PayG nuevas).
+# B1 ~= USD 13/mes prorrateado.
+os_type         = "Windows"
+app_service_sku = "F1"
+
+tags = {
+  project = "poc-githubactions"
+  managed = "terraform"
+  owner   = "carlos"
+}
